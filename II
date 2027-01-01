@@ -1,0 +1,18 @@
+class Solution(object):
+    def majorityElement(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: List[int]
+        """
+        freq={}
+        n=len(nums)
+        ans=[]
+        for num in nums:
+            if num not in freq:
+                freq[num]=0
+            freq[num]+=1
+            if freq[num]==(n/3)+1:
+                ans.append(num)
+        return ans
+
+        
